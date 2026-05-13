@@ -16,7 +16,8 @@ The 'main.py' is basically the interface to the solver. It has a way to verify i
 
 The cases in case code are still under development (they may change a little). Yet feel free
 	to change them if you need to.
-´´´
+
+```python
 Case_code={
 	"test-0":(2,3,4,0.5),
 	"test-1":(2,10,10,0.7),
@@ -28,6 +29,6 @@ Case_code={
 	"bonus-0":(10,77,77,0.5),
 	"bonus-1":(10,100,100,0.5),
 	}
-´´´
+```
 
 This version of the project statement is also added here.
